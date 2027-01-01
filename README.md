@@ -1,4 +1,4 @@
-# Project controls, voice-first
+![Project controls: voice, evidence, action](profile-banner.png)
 
 **Construction project controls · Voice workflows · Evidence-linked reporting**
 

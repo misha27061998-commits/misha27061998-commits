@@ -1,16 +1,19 @@
-## Hi there 👋
+# Project controls, voice-first
 
-<!--
-**misha27061998-commits/misha27061998-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Construction project controls · Voice workflows · Evidence-linked reporting**
 
-Here are some ideas to get you started:
+Exploring ways to make project information easier to navigate, compare and use in local action drafts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+[**Project Controls Voice Kit**](https://github.com/misha27061998-commits/project-controls-voice-kit)
+
+An independent open-source reference for voice-first construction project controls, using synthetic data.
+
+**Explore:** project context and reports · dated snapshots · baseline vs forecast
+
+**Prepare:** local action drafts with explicit confirmation
+
+---
+
+Reference implementation only; not the private operational platform.
